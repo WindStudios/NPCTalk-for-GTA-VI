@@ -36,7 +36,7 @@ NPC Talk is a story-mode mod for GTA VI on PC, built as a [ViceHook](https://git
    mods\NpcTalk\settings.ini
    ```
 
-4. Create a key at [console.groq.com/keys](https://console.groq.com/keys) and put it after `api_key =` in `settings.ini`.
+4. Create a key at https://www.google.com/url?sa=i&source=web&rct=j&url=https://aistudio.google.com/docs&ved=2ahUKEwjY6fuWrOWYAxWTgv0HHRM8KcQQy_kOegYIAggDEAQ&opi=89978449&cd&psig=AOvVaw1Y-SpjODNWwpuGry9jT0e2&ust=1797971569458000  and put it after `api_key =` in `settings.ini`.
 5. In the game, press **F4** > Plugins > NPC Talk > **Test the AI and the voice**.
 
 **Updating:** replace only `NpcTalk.asi`, so you keep your settings.
